@@ -7,7 +7,11 @@ const app = express();
 
 //middlewars
 app.use(express.json());
-app.use(cors());
+app.use(cors({
+    origin: 'http://localhost:5173',
+    methods: ['POST'],
+    credentials: true
+}));
 
 app.use('/api',uploadRoutes);
 
