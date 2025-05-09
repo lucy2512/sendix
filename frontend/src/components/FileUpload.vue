@@ -37,6 +37,9 @@
 <script>
 import axios from 'axios';
 
+
+const api = import.meta.env.VITE_API_URL;
+
 export default {
 name: 'FileUpload',
 data() {
@@ -60,7 +63,8 @@ methods: {
     formData.append('file', this.file);
 
     try {
-        const response = await axios.post('http://localhost:5000/api/upload', formData, {
+        console.log("API:",api);
+        const response = await axios.post(`${api}/upload`, formData, {
         headers: {
             'Content-Type': 'multipart/form-data',
         },
@@ -81,4 +85,3 @@ body {
 font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 </style>
-  
