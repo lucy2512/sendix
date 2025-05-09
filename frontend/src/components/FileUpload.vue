@@ -16,10 +16,7 @@
     </button>
 
     
-    <!-- <div>
-        <p v-if="error" class="mt-4 text-red-500 font-medium">{{ error }}</p>
-        <p v-else class="mt-4 text-green-500 font-medium">File uploaded successfully!!!</p>
-    </div> -->
+    
     <div v-if="fileUrl" class="mt-6 p-4 bg-green-100 border border-green-300 rounded">
         <p class="text-green-800 font-semibold mb-2">File uploaded successfully:</p>
         <a
@@ -29,6 +26,9 @@
         >
         {{ fileUrl }}
         </a>
+    </div>
+    <div>
+        <p v-if="error" class="mt-4 text-red-500 font-medium">{{ error }}</p>
     </div>
     </div>
 </div>
