@@ -64,7 +64,7 @@ methods: {
 
     try {
         console.log("API:",api);
-        const response = await axios.post(`${api}/upload`, formData, {
+        const response = await axios.post(`${api}/api/upload`, formData, {
         headers: {
             'Content-Type': 'multipart/form-data',
         },
