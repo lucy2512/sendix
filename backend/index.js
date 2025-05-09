@@ -7,7 +7,9 @@ const app = express();
 
 //middlewars
 app.use(express.json());
-app.use(cors());
+app.use(cors({
+    origin:"https://sendix.vercel.app/"
+}));
 
 app.use('/api',uploadRoutes);
 
