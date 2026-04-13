@@ -8,9 +8,9 @@
   },
   "type": "module",
   "keywords": [],
-  "author": "",
+  "author": "Parthib Kumar Sarkar",
   "license": "ISC",
-  "description": "",
+  "description": "A secure file sharing application",
   "dependencies": {
     "@aws-sdk/client-s3": "^3.803.0",
     "aws-sdk": "^2.1692.0",
